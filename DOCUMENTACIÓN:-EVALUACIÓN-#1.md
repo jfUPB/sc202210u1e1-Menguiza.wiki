@@ -27,4 +27,4 @@ Se plantea revisar el registro del teclado para validar si se presiona la tecla 
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Bloque%20de%20Codigo%20CheckKeyboard.jpg?raw=true)
 
-
+**Traduciendo las instrucciones a un lenguaje de alto nivel como C#, tenemos que:**
