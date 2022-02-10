@@ -11,7 +11,9 @@ En un principio, se hace una inicialización de variables.
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%201.png?raw=true)
 
-1. 
+1. _Instanciación de variable "keycodeF" con el valor 70 (decodificación de la letra "F") almacenado._
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%201.png?raw=true)
 
 se plantea hacer iteraciones racionales como el ciclo "for" para recorrer todo el índice de pixeles del display a colorear.
 Con esto entendemos que, se tiene una cantidad de pixeles limite y debemos de llenar cada espacio de memoria asociado a tales para brindar el feedback visual de color que se busca para la actividad.
