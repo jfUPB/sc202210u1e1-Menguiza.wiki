@@ -23,7 +23,7 @@ En un principio, se hace una inicialización de variables.
 
 Se plantea revisar el registro del teclado para validar si se presiona la tecla F.
 
-** En lenguaje ensamblador seria: **
+**En lenguaje ensamblador seria:**
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Bloque%20de%20Codigo%20CheckKeyboard.jpg?raw=true)
 
