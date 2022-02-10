@@ -28,3 +28,11 @@ Se plantea revisar el registro del teclado para validar si se presiona la tecla 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Bloque%20de%20Codigo%20CheckKeyboard.jpg?raw=true)
 
 **Traduciendo las instrucciones a un lenguaje de alto nivel como C#, tenemos que:**
+
+Ciclo de llamado de la función para revisar inputs de teclado:
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Ciclo%201.jpg?raw=true)
+
+Función para revisar inputs de teclado: 
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Funcion%201.jpg?raw=true)
