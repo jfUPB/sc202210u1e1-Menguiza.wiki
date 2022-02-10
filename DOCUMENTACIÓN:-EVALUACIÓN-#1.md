@@ -1,4 +1,4 @@
-# Lógica principal a implementar:
+# Lógica a implementar:
 En un principio, se hace una inicialización de variables.
 
 **En lenguaje ensamblador seria:**
