@@ -11,7 +11,7 @@ En un principio, se hace una inicialización de variables.
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%201.png?raw=true)
 
-1. _Instanciación de variable "keycodeF" con el valor 70 (decodificación de la letra "F") almacenado._
+2. _Instanciación de variable "keycodeF" con el valor 70 (decodificación de la letra "F") almacenado._
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%202.png?raw=true)
 
