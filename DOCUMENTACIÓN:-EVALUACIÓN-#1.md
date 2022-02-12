@@ -43,3 +43,6 @@ Con un ciclo while expresamos la iteración constante antes de que cambie el val
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%204.png?raw=true)
 
+2. _Actualizamos el valor del "current" (el pixel en cuestión) para reiniciarlo en 24575 cada vez que se cumpla el ciclo de iteración._
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%205.png?raw=true)
