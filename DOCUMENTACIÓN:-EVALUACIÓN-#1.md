@@ -50,3 +50,7 @@ Con un ciclo while expresamos la iteración constante antes de que cambie el val
 3. _Revisamos el valor almacenado en el espacio de RAM 24576 (espacio dedicado a leer los inputs de teclado) y comparamos el valor con el código de la F, en caso de coincidir cambiamos el valor de "fillValue" a -1 y llamamos el bloque de código o función "Draw"._
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%206.png?raw=true)
+
+4. _Complementando la revisión anterior, en caso de no cumplir con la condición, se mantiene el valor del "fillValue" en 0 para mantener la pantalla en blanco._
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%207.png?raw=true)
