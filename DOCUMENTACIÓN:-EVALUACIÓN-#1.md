@@ -39,5 +39,7 @@ Función para revisar inputs de teclado:
 
 Con un ciclo while expresamos la iteración constante antes de que cambie el valor de "fillValue" y con la función "CheckKeyboard" revisamos el valor actual de "fillValue" y lo cambiamos en caso de que cumpla con los requisitos de cambio.
 
-1. _Instanciación de variable "keyboard" con el valor 24576 (posición de memoria que registra el input de teclado) almacenado._
+1. _Condicional para revisar si el valor de llenado "fillValue" es diferente de 0 y en caso tal, hacer un salto a la función o bloque de código "Black_Screen", indicándole al sistema que ya la pantalla esta en negro._
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%204.png?raw=true)
 
