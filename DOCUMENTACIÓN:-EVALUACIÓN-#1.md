@@ -54,3 +54,13 @@ Con un ciclo while expresamos la iteración constante antes de que cambie el val
 4. _Complementando la revisión anterior, en caso de no cumplir con la condición, se mantiene el valor del "fillValue" en 0 para mantener la pantalla en blanco._
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%207.png?raw=true)
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Se plantea el coloreado de cada pixel con el valor almacenado en "fillValue".
+
+**En lenguaje ensamblador seria:**
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Bloque%20de%20Codigo%20Draw.jpg?raw=true)
+
+**Traduciendo las instrucciones a un lenguaje de alto nivel como C#, tenemos que:**
