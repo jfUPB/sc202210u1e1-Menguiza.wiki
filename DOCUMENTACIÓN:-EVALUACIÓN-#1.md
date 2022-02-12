@@ -67,7 +67,7 @@ Se plantea el coloreado de cada pixel con el valor almacenado en "fillValue".
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Funcion%202.jpg?raw=true)
 
-Como es evidente, esta porción de código pasada a lenguaje de alto nivel es sumamente simplificable. Con una sola instrucción for se pueden suplir cada una de las lineas del bloque de código "Draw" en Assembly.
+Como es evidente, esta porción de código pasada a lenguaje de alto nivel es sumamente simplificable. Con una sola instrucción for se pueden suplir cada una de las líneas del bloque de código "Draw" en Assembly.
 Desde establecer el limite de iteración en 16384, hasta rellenar cada espacio requerido de la RAM con el valor solicitado.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
