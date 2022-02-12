@@ -71,3 +71,7 @@ Como es evidente, esta porción de código pasada a lenguaje de alto nivel es su
 Desde establecer el limite de iteración en 16384, hasta rellenar cada espacio requerido de la RAM con el valor solicitado.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
+
+Se plantea revisar el registro del teclado para validar si se presiona la tecla C.
+
+![]()
