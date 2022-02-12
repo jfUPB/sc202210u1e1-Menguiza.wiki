@@ -64,3 +64,5 @@ Se plantea el coloreado de cada pixel con el valor almacenado en "fillValue".
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Bloque%20de%20Codigo%20Draw.jpg?raw=true)
 
 **Traduciendo las instrucciones a un lenguaje de alto nivel como C#, tenemos que:**
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Funcion%202.jpg?raw=true)
