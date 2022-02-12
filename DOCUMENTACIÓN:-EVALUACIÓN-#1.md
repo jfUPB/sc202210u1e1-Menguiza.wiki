@@ -74,4 +74,9 @@ Desde establecer el limite de iteración en 16384, hasta rellenar cada espacio r
 
 Se plantea revisar el registro del teclado para validar si se presiona la tecla C.
 
-![]()
+**En lenguaje ensamblador seria:**
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Bloque%20de%20Codigo%20BlackScr.jpg?raw=true)
+
+**Traduciendo las instrucciones a un lenguaje de alto nivel como C#, tenemos que:**
+
