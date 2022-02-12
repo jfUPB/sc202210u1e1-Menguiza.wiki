@@ -46,3 +46,7 @@ Con un ciclo while expresamos la iteración constante antes de que cambie el val
 2. _Actualizamos el valor del "current" (el pixel en cuestión) para reiniciarlo en 24575 cada vez que se cumpla el ciclo de iteración._
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%205.png?raw=true)
+
+3. _Revisamos el valor almacenado en el espacio de RAM 24576 (espacio dedicado a leer los inputs de teclado) y comparamos el valor con el código de la F, en caso de coincidir cambiamos el valor de "fillValue" a -1 y llamamos el bloque de código o función "Draw"._
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%206.png?raw=true)
