@@ -82,10 +82,10 @@ Se plantea revisar el registro del teclado para validar si se presiona la tecla 
 
 Ciclo de llamado de la función para revisar inputs de teclado mientras la pantalla este en negro:
 
-![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Ciclo%201.jpg?raw=true)
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Ciclo%202.jpg?raw=true)
 
 Función para revisar inputs de teclado: 
 
-![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Funcion%201.jpg?raw=true)
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Funcion%203.jpg?raw=true)
 
 Con un ciclo while expresamos la iteración constante antes de que cambie el valor de "fillValue" y con la función "CheckKeyboard" revisamos el valor actual de "fillValue" y lo cambiamos en caso de que cumpla con los requisitos de cambio.
