@@ -88,4 +88,4 @@ Función para revisar inputs de teclado:
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Funcion%203.jpg?raw=true)
 
-Con un ciclo while expresamos la iteración constante antes de que cambie el valor de "fillValue" y con la función "CheckKeyboard" revisamos el valor actual de "fillValue" y lo cambiamos en caso de que cumpla con los requisitos de cambio.
+Con un ciclo while expresamos la iteración constante antes de que cambie el valor de "fillValue" y con la función "BlackScreen" cambiamos "fillValue" dependiendo de si el input de teclado cumpla con los requisitos de cambio.
