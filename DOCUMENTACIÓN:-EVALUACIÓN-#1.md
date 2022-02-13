@@ -102,6 +102,6 @@ Con un ciclo while expresamos la iteración constante antes de que cambie el val
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%2011.png?raw=true)
 
-4._El ciclo iterativo en el que se mantendrá infinitamente hasta recibir una C_
+4. _El ciclo iterativo en el que se mantendrá infinitamente hasta recibir una C_
 
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%2010.png?raw=true)
