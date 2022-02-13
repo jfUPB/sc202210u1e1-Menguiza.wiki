@@ -89,3 +89,19 @@ Función para revisar inputs de teclado:
 ![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Funcion%203.jpg?raw=true)
 
 Con un ciclo while expresamos la iteración constante antes de que cambie el valor de "fillValue" y con la función "BlackScreen" cambiamos "fillValue" dependiendo de si el input de teclado cumpla con los requisitos de cambio.
+
+1. _Actualizamos el valor del "current" (el pixel en cuestión) para reiniciarlo en 24575 cada vez que se cumpla el ciclo de iteración._
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%208.png?raw=true)
+
+2. _Revisamos el valor almacenado en el espacio de RAM 24576 (espacio dedicado a leer los inputs de teclado) y comparamos el valor con el código de la C, en caso de coincidir cambiamos el valor de "fillValue" a 0 y llamamos el bloque de código o función "Draw"._
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%209.png?raw=true)
+
+3. _Complementando la revisión anterior, en caso de no cumplir con la condición, se mantiene el valor del "fillValue" en el valor reportado en el espacio de memoria 24575 para mantener la pantalla en negro o en su defecto el color actual. Lo representamos en lenguaje ensamblador como la permanencia en el ciclo sin pasar por el coloreado de pixeles._
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%2011.png?raw=true)
+
+4._El ciclo iterativo en el que se mantendrá infinitamente hasta recibir una C_
+
+![](https://github.com/jfUPB/sc202210u1e1-Menguiza/blob/master/resources/Comparacion%2010.png?raw=true)
